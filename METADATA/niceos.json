@@ -1,0 +1,114 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:dpdk:dpdk:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "sphinx-build",
+      "doxygen",
+      "gcc",
+      "kernel-headers",
+      "libarchive-devel",
+      "libbpf-devel",
+      "libfdt-devel",
+      "libpcap-devel",
+      "meson",
+      "numactl-devel",
+      "openssl-devel",
+      "python3-pyelftools",
+      "rdma-core-devel",
+      "zlib-devel"
+    ],
+    "Requires": [
+      "dpdk = 2:24.11.1-1",
+      "dpdk(x86-64) = 2:24.11.1-1 python3",
+      "kmod pciutils findutils iproute python3-pyelftools",
+      "rdma-core-devel"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/dpdk@24.11.1-1?epoch=2"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "6491b48ab9f53c90eaf0507353e6fe94d95edf0044f5f3bd21cf521a525b3ce7",
+  "metadata_format": 2,
+  "package_dir": "dpdk",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/dpdk.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "dpdk-24.11.1.tar.xz",
+        "gost12": "5b52008ed8b991bcb666b977a013d35c6e9d964c9b0b92196a494c48c328f4cf",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "dpdk-24.11.1.tar.xz",
+        "remote_url": "https://fast.dpdk.org/rel/dpdk-24.11.1.tar.xz",
+        "sha256": "bcae7d42c449fc456dfb279feabcbe0599a29bebb2fe2905761e187339d96b8e",
+        "size": 17409556,
+        "token": "https://fast.dpdk.org/rel/dpdk-24.11.1.tar.xz",
+        "wanted": "dpdk-24.11.1.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": "2",
+    "evr": "2:24.11.1-1",
+    "gost12": "b1313283a72058c0326fc8b88f15cfc75918df329c418ae6ea596022d54e4451",
+    "license": "BSD-3-Clause AND GPL-2.0-only AND LGPL-2.1-only",
+    "name_tag": "dpdk",
+    "preprocessed_sha256": "2b7df25280b8f606ce193da98344ac67d0f71389f3bbb35cdaf8d254ff9a1d86",
+    "release": "1",
+    "sha256": "4ba9821518e05c5577fe879348967ae40e10ecc399e1ab6779daa1d21ad28cbb",
+    "summary": "DPDK - a library for fast packet processing in user space",
+    "url": "https://www.dpdk.org/",
+    "version": "24.11.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "fast.dpdk.org",
+      "www.dpdk.org"
+    ]
+  }
+}

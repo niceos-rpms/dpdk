@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.dpdk.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND GPL-2.0-only AND LGPL-2.1-only"
+          }
+        }
+      ],
+      "name": "dpdk",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "dpdk"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2:24.11.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4ba9821518e05c5577fe879348967ae40e10ecc399e1ab6779daa1d21ad28cbb"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "6491b48ab9f53c90eaf0507353e6fe94d95edf0044f5f3bd21cf521a525b3ce7"
+        }
+      ],
+      "purl": "pkg:rpm/dpdk@24.11.1-1?epoch=2",
+      "type": "library",
+      "version": "24.11.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bcae7d42c449fc456dfb279feabcbe0599a29bebb2fe2905761e187339d96b8e"
+        }
+      ],
+      "name": "dpdk-24.11.1.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://fast.dpdk.org/rel/dpdk-24.11.1.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "dpdk-24.11.1.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.dpdk.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND GPL-2.0-only AND LGPL-2.1-only"
+          }
+        }
+      ],
+      "name": "dpdk",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "dpdk"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2:24.11.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4ba9821518e05c5577fe879348967ae40e10ecc399e1ab6779daa1d21ad28cbb"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "6491b48ab9f53c90eaf0507353e6fe94d95edf0044f5f3bd21cf521a525b3ce7"
+        }
+      ],
+      "purl": "pkg:rpm/dpdk@24.11.1-1?epoch=2",
+      "type": "library",
+      "version": "24.11.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

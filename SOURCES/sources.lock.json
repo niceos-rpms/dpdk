@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "dpdk-24.11.1.tar.xz",
+      "gost12": "5b52008ed8b991bcb666b977a013d35c6e9d964c9b0b92196a494c48c328f4cf",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "dpdk-24.11.1.tar.xz",
+      "remote_url": "https://fast.dpdk.org/rel/dpdk-24.11.1.tar.xz",
+      "sha256": "bcae7d42c449fc456dfb279feabcbe0599a29bebb2fe2905761e187339d96b8e",
+      "size": 17409556,
+      "token": "https://fast.dpdk.org/rel/dpdk-24.11.1.tar.xz",
+      "wanted": "dpdk-24.11.1.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "dpdk",
+    "dir_policy": "spec-basename",
+    "epoch": "2",
+    "evr": "2:24.11.1-1",
+    "name": "dpdk",
+    "release": "1",
+    "version": "24.11.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "dpdk.spec",
+    "gost12": "b1313283a72058c0326fc8b88f15cfc75918df329c418ae6ea596022d54e4451",
+    "preprocessed_sha256": "2b7df25280b8f606ce193da98344ac67d0f71389f3bbb35cdaf8d254ff9a1d86",
+    "sha256": "4ba9821518e05c5577fe879348967ae40e10ecc399e1ab6779daa1d21ad28cbb"
+  }
+}
